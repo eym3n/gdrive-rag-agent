@@ -4,7 +4,12 @@ A powerful Retrieval-Augmented Generation (RAG) application that allows you to c
 
 ## ✨ Features
 
-- **Google Drive Ingestion**: Seamlessly download and process PDF and Text files from any *public* Google Drive folder.
+- **Google Drive Ingestion**: Seamlessly download and process files from any *public* Google Drive folder.
+  - **Supported Formats**:
+    - **Documents**: PDF, DOCX, TXT, RTF
+    - **Notes**: Markdown, RST
+    - **Code**: Python, JS/TS, Java, C/C++, Go, Rust, SQL, Shell
+    - **Data**: JSON, YAML, XML, CSV
 - **RAG Architecture**: Uses OpenAI's embeddings and `gpt-4o` (configurable) to retrieve relevant information and generate accurate answers.
 - **Persistent Memory**:
   - **Vector Store**: Document embeddings are stored locally using ChromaDB, persistent per session.

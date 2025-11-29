@@ -20,7 +20,15 @@ def main():
 
     st.title("📂 Google Drive RAG Agent")
     st.markdown(
-        "Enter a **Public** Google Drive Folder link below. The agent will read it into memory and answer your questions."
+        """
+        Enter a **Public** Google Drive Folder link below. The agent will read it into memory and answer your questions.
+        
+        **Supported Formats:**
+        - 📄 **Documents:** PDF, DOCX, TXT, RTF
+        - 📝 **Notes:** Markdown, RST
+        - 💻 **Code:** Python, JS/TS, Java, C/C++, Go, Rust, SQL, Shell
+        - 📊 **Data:** JSON, YAML, XML, CSV
+        """
     )
 
     # --- SESSION STATE INITIALIZATION ---

@@ -16,6 +16,8 @@ CHUNK_OVERLAP = 200
 # Search Configuration
 SEARCH_K = 4
 
+# Ingestion Configuration
+MAX_FOLDER_SIZE_MB = 500
 
 # Environment Variables (can be accessed directly or via this wrapper)
 def get_openai_api_key():
